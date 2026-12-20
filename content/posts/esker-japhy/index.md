@@ -50,4 +50,4 @@ the frame is a large Esker Japhy with a black ED coat. up front, a Thomson X4 El
 
 the drivetrain keeps things simple: SRAM carbon cranks and a SRAM DUB bottom bracket turn a 32T 5DEV chainring, with a Wolf Tooth 17T rear cog held in place by a Surly single-speed spacer kit.
 
-the wheels are a Race Face ARC 30 wheelset wrapped in 45NRTH Wrathchild studded tires, sized 29 x 2.6 inches. a Thomson dropper post with 150 mm of travel sits under a WTB Diva saddle with titanium rails, secured by a Wolf Tooth seat collar. Race Face pedals and a Mica Rat Tail rack finish it off.
+the wheels are a Race Face ARC 30 wheelset wrapped in 45NRTH Wrathchild studded tires, sized 29 x 2.6 inches. a Thomson dropper post with 150 mm of travel sits under a WTB Deva saddle with titanium rails, secured by a Wolf Tooth seat collar. Race Face pedals and a Mica Rat Tail rack finish it off.
