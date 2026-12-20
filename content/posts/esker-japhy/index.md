@@ -16,32 +16,32 @@ too many times I fell flat on my back traveling the icy streets of Minneapolis o
 
 <figure>
   <img src="front-cockpit.JPG" alt="front view of the bike with its handlebar, saddle, and suspension fork">
-  <figcaption>the view from the front.</figcaption>
+  <figcaption>front view.</figcaption>
 </figure>
 
 <figure>
   <img src="front-wheel.JPG" alt="close-up of the front wheel, tire, fork, and disc brake">
-  <figcaption>the business end of the 130 fork.</figcaption>
+  <figcaption>rebadged fork; Kieth Haring 130 mm.</figcaption>
 </figure>
 
 <figure>
   <img src="fork.JPG" alt="front half of the bike with its wide tire and suspension fork beside the creek">
-  <figcaption>wide tires for whatever the streets decide to become.</figcaption>
+  <figcaption>front side.</figcaption>
 </figure>
 
 <figure>
   <img src="drivetrain.JPG" alt="close-up of the bike's crank, purple chainring, and platform pedal">
-  <figcaption>a little color in the drivetrain.</figcaption>
+  <figcaption>no nonsense. single speed.</figcaption>
 </figure>
 
 <figure>
   <img src="cockpit.JPG" alt="close-up of the bike's handlebar, brake lever, and cables">
-  <figcaption>cockpit details.</figcaption>
+  <figcaption>cockpit.</figcaption>
 </figure>
 
 <figure>
   <img src="rear.JPG" alt="close-up of the rear half of the bike with its fat tire and rear rack">
-  <figcaption>built to keep moving when the pavement gets ugly.</figcaption>
+  <figcaption>back end. the Mica rack pairs well with panniers.</figcaption>
 </figure>
 
 ## components
@@ -50,4 +50,4 @@ the frame is a large Esker Japhy with a black ED coat. up front, a Thomson X4 El
 
 the drivetrain keeps things simple: SRAM carbon cranks and a SRAM DUB bottom bracket turn a 32T 5DEV chainring, with a Wolf Tooth 17T rear cog held in place by a Surly single-speed spacer kit.
 
-the wheels are a Race Face ARC 30 wheelset wrapped in 45NRTH Wrathchild studded tires, sized 29 x 2.6 inches. a Thomson dropper post with 150 mm of travel sits under a WTB Deva saddle with titanium rails, secured by a Wolf Tooth seat collar. Race Face pedals and a Mica Rat Tail rack finish it off.
+the wheels are a Race Face ARC 30 wheelset wrapped in 45NRTH Wrathchild studded tires, sized 29 x 2.6 inches. a Thomson dropper post with 150 mm of travel sits under a WTB Deva saddle with titanium rails, and a Wolf Tooth seat collar. Race Face pedals and a Mica Rat Tail rack finish it off.
